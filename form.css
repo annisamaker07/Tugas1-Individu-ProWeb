@@ -1,0 +1,39 @@
+body {
+  background-color: rgb(146, 255, 230);
+}
+
+
+.judul-besar {
+  margin-left: 515px;
+}
+
+.form-box {
+  background-color: rgb(158, 224, 209);
+  padding: 20px;
+  border-radius: 10px;
+  width: 400px;
+  box-shadow: 2px 2px 8px gray;
+  margin-left: 425px;
+  border-radius: 5px;
+}
+
+label {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  color: rgb(62, 11, 0);
+}
+
+.box-content {
+  padding: 2px 227px 2px 2px;
+}
+
+.submit-style {
+  padding: 7px 170px 7px;
+  background-color: rgb(106, 174, 157);
+  color: rgb(36, 66, 59);
+  font-size: 15px;
+  border-style: solid;
+  border-color: rgb(106, 174, 157);
+  border-radius: 5px;
+  border-radius: 5px;
+}
