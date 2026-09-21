@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator Sederhana</title>
+
+  <style>
+    .main-container {
+      border: solid 1.5px gray;
+      padding: 4px 5px 4px;
+      display: inline-block;
+    }
+
+    .container-one {
+      margin-bottom: 0;
+    }
+
+    .container-two {
+      margin-top: 5px;
+      margin-bottom: o;
+    }
+
+    .container-three {
+      margin-top: 5px;
+      margin-bottom: 0;
+      margin-left: 112px;
+    }
+
+    .container-four {
+      margin-top: 5px;
+    }
+
+    .input-box-3 {
+      margin-left: 63.5px;
+    }
+
+  </style>
+</head>
+<body>
+  
+  <div class="main-container">
+    
+      <div class="container-one">
+        <label for="angka1">Input Bilangan 1</label>
+        <input class="input-box-1" type="number" name="angka1" size="20" id="angka1">
+      </div>
+      
+      <div class="container-two">
+        <label for="angka2">Input Bilangan 2</label>
+        <input class="input-box-2" type="number" name="angka2" size="20" id="angka2">
+      </div>
+   
+
+    <div class="container-three">
+      <button type="button" onclick="hitung('+')">+</button>
+      <button type="button" onclick="hitung('-')">-</button>
+      <button type="button" onclick="hitung('*')">x</button>
+      <button type="button" onclick="hitung('/')">/</button>
+    </div>
+    
+
+    <div class="container-four">
+      <label for="output">Output</label>
+      <input class="input-box-3" type="text" id="output" readonly>
+    </div>
+
+  </div>
+
+  <script>
+    function hitung(operator) {
+      let angka1 =
+      Number(document.getElementById("angka1").value);
+      let angka2 =
+      Number(document.getElementById("angka2").value);
+      
+      let output;
+
+      if (operator === '+') {
+        output = angka1 + angka2;
+      } else if (operator === '-') {
+        output = angka1 - angka2;
+      } else if (operator === '*') {
+        output = angka1 * angka2;
+      } else if (operator === '/') {
+        output = angka1 / angka2;
+      } else {
+        alert("Please enter the operator");
+      }
+
+      document.getElementById("output").value = output;
+    }
+
+    console.log(output);
+
+    
+  </script>
+  
+  
+
+</body>
+</html>
